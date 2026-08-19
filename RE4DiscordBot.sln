@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RE4DiscordBot.Core", "RE4DiscordBot.Core\RE4DiscordBot.Core.csproj", "{A9EE7497-B105-43DB-91ED-1AAA9662840A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RE4DiscordBot.GameInterface", "RE4DiscordBot.GameInterface\RE4DiscordBot.GameInterface.csproj", "{169802C9-32A4-459E-9BAA-F43E34695E08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RE4DiscordBot.Bot", "RE4DiscordBot.Bot\RE4DiscordBot.Bot.csproj", "{3F4ED273-EE85-478D-9C04-B851E33F8C98}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EscribirUnaPerraLetra", "EscribirUnaPerraLetra\EscribirUnaPerraLetra.csproj", "{3D44C3C3-DFB2-4B03-B978-11FC18CBA2CD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A9EE7497-B105-43DB-91ED-1AAA9662840A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9EE7497-B105-43DB-91ED-1AAA9662840A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9EE7497-B105-43DB-91ED-1AAA9662840A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9EE7497-B105-43DB-91ED-1AAA9662840A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{169802C9-32A4-459E-9BAA-F43E34695E08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169802C9-32A4-459E-9BAA-F43E34695E08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169802C9-32A4-459E-9BAA-F43E34695E08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169802C9-32A4-459E-9BAA-F43E34695E08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F4ED273-EE85-478D-9C04-B851E33F8C98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F4ED273-EE85-478D-9C04-B851E33F8C98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F4ED273-EE85-478D-9C04-B851E33F8C98}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F4ED273-EE85-478D-9C04-B851E33F8C98}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3D44C3C3-DFB2-4B03-B978-11FC18CBA2CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3D44C3C3-DFB2-4B03-B978-11FC18CBA2CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3D44C3C3-DFB2-4B03-B978-11FC18CBA2CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3D44C3C3-DFB2-4B03-B978-11FC18CBA2CD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {659A520F-9BF5-475F-9450-2796EA727531}
+	EndGlobalSection
+EndGlobal
